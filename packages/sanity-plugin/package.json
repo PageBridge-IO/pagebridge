@@ -3,6 +3,11 @@
   "version": "0.3.5",
   "description": "Sanity Studio plugin for PageBridge — performance pane, decay alerts, and refresh queue powered by Google Search Console data",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PageBridge-IO/pagebridge.git",
+    "directory": "packages/sanity-plugin"
+  },
   "private": false,
   "type": "module",
   "keywords": [
@@ -44,27 +49,29 @@
     "lint": "eslint ."
   },
   "peerDependencies": {
-    "sanity": "^4.0.0 || ^5.0.0",
-    "@sanity/ui": "^3.0.0",
-    "@sanity/icons": "^3.0.0",
-    "react": "^18 || ^19",
-    "react-dom": "^18 || ^19"
+    "sanity": "^6.27.0 || ^7.0.0",
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2"
   },
   "dependencies": {
+    "@sanity/ui": "^3.0.0",
+    "@sanity/icons": "^3.0.0",
     "@swc/helpers": "^0.5.18"
   },
   "devDependencies": {
     "@pagebridge/eslint-config": "workspace:^",
     "@pagebridge/typescript-config": "workspace:^",
-    "sanity": "^5.9.0",
-    "@sanity/ui": "^3.1.11",
-    "@sanity/icons": "^3.7.4",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3",
+    "sanity": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "styled-components": "^6.7.0",
     "@types/node": "^22.15.3",
     "@types/react": "19.2.3",
     "@types/react-dom": "19.2.3",
     "eslint": "^9.39.1",
     "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.12"
   }
 }
