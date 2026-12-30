@@ -111,7 +111,7 @@ This is a Turborepo monorepo. All packages are 100% TypeScript.
 
 | Package | Description | npm |
 |---------|-------------|-----|
-| [`@pagebridge/sanity`](packages/sanity-plugin) | Sanity Studio v3 plugin — schemas, performance pane, refresh queue | [![npm](https://img.shields.io/npm/v/@pagebridge/sanity.svg)](https://www.npmjs.com/package/@pagebridge/sanity) |
+| [`@pagebridge/sanity`](packages/sanity-plugin) | Sanity Studio v6 and v7 plugin — schemas, performance pane, refresh queue | [![npm](https://img.shields.io/npm/v/@pagebridge/sanity.svg)](https://www.npmjs.com/package/@pagebridge/sanity) |
 | [`@pagebridge/cli`](apps/cli) | CLI for syncing GSC data, running diagnostics, and managing setup | [![npm](https://img.shields.io/npm/v/@pagebridge/cli.svg)](https://www.npmjs.com/package/@pagebridge/cli) |
 | [`@pagebridge/core`](packages/core) | Sync engine, decay detection, URL matching, task generation | [![npm](https://img.shields.io/npm/v/@pagebridge/core.svg)](https://www.npmjs.com/package/@pagebridge/core) |
 | [`@pagebridge/db`](packages/db) | Drizzle ORM schema and PostgreSQL client | [![npm](https://img.shields.io/npm/v/@pagebridge/db.svg)](https://www.npmjs.com/package/@pagebridge/db) |

@@ -1,6 +1,6 @@
 # @pagebridge/sanity
 
-Sanity Studio v3 plugin for PageBridge. Provides document schemas, UI components, and tools for viewing search performance data and managing content refresh tasks.
+Sanity Studio v6 and v7 plugin for PageBridge. Provides document schemas, UI components, and tools for viewing search performance data and managing content refresh tasks.
 
 ## Installation
 
@@ -187,11 +187,9 @@ The components use Sanity UI and follow the Studio's theme. No additional CSS is
 
 ## Peer Dependencies
 
-- `sanity` >= 3.0.0
-- `react` >= 18.0.0
-- `react-dom` >= 18.0.0
-- `@sanity/ui` >= 2.0.0
-- `@sanity/icons` >= 3.0.0
+- `sanity` ^6.27.0 || ^7.0.0
+- `react` ^19.2.2
+- `react-dom` ^19.2.2
 
 ## Exports
 
